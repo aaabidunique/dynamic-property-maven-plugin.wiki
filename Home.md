@@ -1,1 +1,4 @@
-Welcome to the dynamic-property-maven-plugin wiki!
+# Welcome to the dynamic-property-maven-plugin wiki!
+
+This plugin is used for creating/modifying pom/maven properties while triggering build.
+This plugin is made available using jitpack.io, so maybe some configuration need to be done before actually using it.
