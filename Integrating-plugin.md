@@ -13,9 +13,9 @@ Use pom based repository for fetching plugin  i.e
 #### Using proxy repository in private nexus repository
 
 
-2. If you are using private nexus repository then,
-2.1. Add https://jitpack.io as a new maven2 (proxy) repository in Nexus.
-2.2. Add that repository to Maven-public group.
+2. If you are using private nexus repository then,<br/>
+2.1. Add https://jitpack.io as a new maven2 (proxy) repository in Nexus.<br/>
+2.2. Add that repository to Maven-public group.<br/>
 
 #### At last add plugin in your pom.xml
 ```xml
