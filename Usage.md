@@ -66,3 +66,9 @@ The phase should be **validate** phase since dynamic properties injection should
 **Note:**
 This plugin supports multiple operation.
 Each operation supports multiple true and false operation.
+
+Currently supported operator are:
+> EQUALS
+> EQUALS_IGNORE_CASE
+> CONTAINS
+> REGEX
